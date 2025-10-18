@@ -1264,6 +1264,131 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:VBUS"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "VBUS"
+				(at 0 3.556 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VBUS\""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "VBUS_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VBUS_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:VCC"
 			(power)
 			(pin_numbers
@@ -1704,6 +1829,16 @@
 	)
 	(wire
 		(pts
+			(xy 472.44 245.11) (xy 474.98 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0052c3a0-e2e0-42d3-a468-1eb67275a601")
+	)
+	(wire
+		(pts
 			(xy 505.46 33.02) (xy 505.46 36.83)
 		)
 		(stroke
@@ -1794,6 +1929,16 @@
 	)
 	(wire
 		(pts
+			(xy 483.87 228.6) (xy 483.87 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a8275d5-c546-4748-86ac-3f0602f0c913")
+	)
+	(wire
+		(pts
 			(xy 414.02 77.47) (xy 415.29 77.47)
 		)
 		(stroke
@@ -1834,6 +1979,16 @@
 	)
 	(wire
 		(pts
+			(xy 483.87 227.33) (xy 482.6 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0dabafc4-8f41-441e-b368-045447ce01e7")
+	)
+	(wire
+		(pts
 			(xy 27.94 180.34) (xy 27.94 218.44)
 		)
 		(stroke
@@ -1851,6 +2006,16 @@
 			(type default)
 		)
 		(uuid "0e9e96a2-2afd-4c0e-9104-1d015e8e0f6b")
+	)
+	(wire
+		(pts
+			(xy 483.87 262.89) (xy 482.6 262.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ee696a4-6123-4f14-9228-3720e4b5c382")
 	)
 	(wire
 		(pts
@@ -1951,6 +2116,16 @@
 			(type default)
 		)
 		(uuid "13959962-c1e5-4645-9e29-024e2daee9cd")
+	)
+	(wire
+		(pts
+			(xy 483.87 209.55) (xy 482.6 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "143fa3c6-85fa-4569-af5c-3750a5eeabba")
 	)
 	(wire
 		(pts
@@ -2224,6 +2399,16 @@
 	)
 	(wire
 		(pts
+			(xy 524.51 165.1) (xy 523.24 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fd3b60b-4aea-4f7f-a120-98677808ca08")
+	)
+	(wire
+		(pts
 			(xy 179.07 40.64) (xy 194.31 40.64)
 		)
 		(stroke
@@ -2244,6 +2429,16 @@
 	)
 	(wire
 		(pts
+			(xy 462.28 227.33) (xy 464.82 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3079c34a-390a-4704-a66e-73d47215b01e")
+	)
+	(wire
+		(pts
 			(xy 509.27 200.66) (xy 511.81 200.66)
 		)
 		(stroke
@@ -2261,6 +2456,16 @@
 			(type default)
 		)
 		(uuid "3263ed14-16f9-4516-9736-cc4defd670a5")
+	)
+	(wire
+		(pts
+			(xy 524.51 171.45) (xy 524.51 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "326fbab9-ac8c-4769-832b-dac68f81cd2b")
 	)
 	(wire
 		(pts
@@ -2301,6 +2506,16 @@
 			(type default)
 		)
 		(uuid "345047bb-b810-445c-870b-2825fcf853d2")
+	)
+	(wire
+		(pts
+			(xy 462.28 254) (xy 464.82 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34cab7ce-8a4d-4024-86d4-9f720ae33c8a")
 	)
 	(wire
 		(pts
@@ -2374,6 +2589,16 @@
 	)
 	(wire
 		(pts
+			(xy 472.44 236.22) (xy 474.98 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b05141d-0ee8-40db-8ccc-aa25d94f9894")
+	)
+	(wire
+		(pts
 			(xy 74.93 182.88) (xy 91.44 182.88)
 		)
 		(stroke
@@ -2401,6 +2626,16 @@
 			(type default)
 		)
 		(uuid "3cc8d98b-c184-4faf-8ab2-be527ad3f62b")
+	)
+	(wire
+		(pts
+			(xy 483.87 246.38) (xy 483.87 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cfc6ab3-c7fa-4108-9db8-63c02e3db545")
 	)
 	(wire
 		(pts
@@ -2544,6 +2779,26 @@
 	)
 	(wire
 		(pts
+			(xy 483.87 210.82) (xy 483.87 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "460767ff-3e79-46f1-abc7-36a335ca2489")
+	)
+	(wire
+		(pts
+			(xy 462.28 236.22) (xy 464.82 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "461e060f-35c6-4f04-87ed-3d94e23dbf2c")
+	)
+	(wire
+		(pts
 			(xy 35.56 218.44) (xy 27.94 218.44)
 		)
 		(stroke
@@ -2624,6 +2879,16 @@
 	)
 	(wire
 		(pts
+			(xy 472.44 262.89) (xy 474.98 262.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "504667f9-6e08-41b2-8277-7ca4e80e6ab7")
+	)
+	(wire
+		(pts
 			(xy 447.04 113.03) (xy 445.77 113.03)
 		)
 		(stroke
@@ -2674,6 +2939,16 @@
 	)
 	(wire
 		(pts
+			(xy 462.28 200.66) (xy 464.82 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5598c52f-1b0b-4af8-be73-dcf6bdb9ecae")
+	)
+	(wire
+		(pts
 			(xy 142.24 104.14) (xy 152.4 104.14)
 		)
 		(stroke
@@ -2701,6 +2976,16 @@
 			(type default)
 		)
 		(uuid "5734560b-6160-4785-94d8-8aedf14bd9a8")
+	)
+	(wire
+		(pts
+			(xy 483.87 200.66) (xy 482.6 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57682254-8e78-49f8-8ee6-5e008c2fb37b")
 	)
 	(wire
 		(pts
@@ -2854,6 +3139,16 @@
 	)
 	(wire
 		(pts
+			(xy 462.28 209.55) (xy 464.82 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "644b5a28-0966-4f71-bd7f-00dd35166e86")
+	)
+	(wire
+		(pts
 			(xy 63.5 59.69) (xy 59.69 59.69)
 		)
 		(stroke
@@ -2914,6 +3209,16 @@
 	)
 	(wire
 		(pts
+			(xy 483.87 254) (xy 482.6 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a1e905b-1ff3-46a3-882f-eb04bd00a095")
+	)
+	(wire
+		(pts
 			(xy 492.76 64.77) (xy 494.03 64.77)
 		)
 		(stroke
@@ -2961,6 +3266,16 @@
 			(type default)
 		)
 		(uuid "6bd2cc42-4e91-4967-a892-1208e3ce0a67")
+	)
+	(wire
+		(pts
+			(xy 483.87 264.16) (xy 483.87 262.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c39d2f9-9aa9-4cb2-9229-322ca47b772c")
 	)
 	(wire
 		(pts
@@ -3101,6 +3416,16 @@
 			(type default)
 		)
 		(uuid "7628fd1a-9833-401a-80dc-aaf90169a783")
+	)
+	(wire
+		(pts
+			(xy 483.87 255.27) (xy 483.87 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76553495-fd20-4859-9323-f20b9b15cc25")
 	)
 	(wire
 		(pts
@@ -3374,6 +3699,16 @@
 	)
 	(wire
 		(pts
+			(xy 462.28 245.11) (xy 464.82 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8efe281a-0fc9-4371-a115-40d8b581a83b")
+	)
+	(wire
+		(pts
 			(xy 447.04 125.73) (xy 445.77 125.73)
 		)
 		(stroke
@@ -3474,6 +3809,16 @@
 	)
 	(wire
 		(pts
+			(xy 483.87 219.71) (xy 483.87 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b9dc8b1-e485-49af-b04f-c070e808ab75")
+	)
+	(wire
+		(pts
 			(xy 524.51 152.4) (xy 523.24 152.4)
 		)
 		(stroke
@@ -3541,6 +3886,16 @@
 			(type default)
 		)
 		(uuid "9ffed25d-f0eb-4bf7-b241-ca3421b2f96a")
+	)
+	(wire
+		(pts
+			(xy 462.28 262.89) (xy 464.82 262.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0ca05e9-ab00-4c8d-b83e-2cc7ebdc3852")
 	)
 	(wire
 		(pts
@@ -4054,6 +4409,26 @@
 	)
 	(wire
 		(pts
+			(xy 483.87 245.11) (xy 482.6 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c69777b7-26b3-4ad6-a463-abc6029143c0")
+	)
+	(wire
+		(pts
+			(xy 483.87 237.49) (xy 483.87 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c74f8b1e-a014-4aa8-a27b-93e2a92d1ccd")
+	)
+	(wire
+		(pts
 			(xy 525.78 114.3) (xy 525.78 113.03)
 		)
 		(stroke
@@ -4091,6 +4466,16 @@
 			(type default)
 		)
 		(uuid "ca6d1e40-d471-48b2-b6dd-10cc911a4629")
+	)
+	(wire
+		(pts
+			(xy 510.54 167.64) (xy 513.08 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca9fc721-2a9d-4638-84f1-b8a66d1377c2")
 	)
 	(wire
 		(pts
@@ -4204,6 +4589,16 @@
 	)
 	(wire
 		(pts
+			(xy 462.28 218.44) (xy 464.82 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2ecfdbf-3163-4f6c-a605-eb33cbad1c10")
+	)
+	(wire
+		(pts
 			(xy 504.19 100.33) (xy 505.46 100.33)
 		)
 		(stroke
@@ -4211,6 +4606,16 @@
 			(type default)
 		)
 		(uuid "d32ab76c-612c-4b6d-abd8-4da24498973d")
+	)
+	(wire
+		(pts
+			(xy 524.51 170.18) (xy 523.24 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3434fda-5514-457f-955f-2e00eeb0de21")
 	)
 	(wire
 		(pts
@@ -4314,6 +4719,16 @@
 	)
 	(wire
 		(pts
+			(xy 483.87 236.22) (xy 482.6 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db28451e-c04b-43e2-b031-faed6edeb263")
+	)
+	(wire
+		(pts
 			(xy 519.43 236.22) (xy 521.97 236.22)
 		)
 		(stroke
@@ -4341,6 +4756,16 @@
 			(type default)
 		)
 		(uuid "db998b92-f168-4dae-96b9-85c0260e5786")
+	)
+	(wire
+		(pts
+			(xy 472.44 200.66) (xy 474.98 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dbc4a9cb-0770-4cd3-a8b3-4c0b22a36404")
 	)
 	(wire
 		(pts
@@ -4424,6 +4849,26 @@
 	)
 	(wire
 		(pts
+			(xy 483.87 218.44) (xy 482.6 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5141809-0bbb-49ae-b27c-b7c27da2dacb")
+	)
+	(wire
+		(pts
+			(xy 472.44 209.55) (xy 474.98 209.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e552b49c-605f-4cd8-aa0d-0e2340de1a7e")
+	)
+	(wire
+		(pts
 			(xy 530.86 201.93) (xy 530.86 200.66)
 		)
 		(stroke
@@ -4451,6 +4896,16 @@
 			(type default)
 		)
 		(uuid "e665bb07-5c7e-4ed0-9f43-c733c056c652")
+	)
+	(wire
+		(pts
+			(xy 483.87 201.93) (xy 483.87 200.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e68e5780-f738-4d65-8d48-44cb5c68643a")
 	)
 	(wire
 		(pts
@@ -4494,6 +4949,16 @@
 	)
 	(wire
 		(pts
+			(xy 472.44 254) (xy 474.98 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e837943a-eccc-47a4-bab5-dba214157ce0")
+	)
+	(wire
+		(pts
 			(xy 152.4 33.02) (xy 152.4 71.12)
 		)
 		(stroke
@@ -4511,6 +4976,16 @@
 			(type default)
 		)
 		(uuid "e904163c-9828-4f0c-91ab-8e7c0affdacc")
+	)
+	(wire
+		(pts
+			(xy 472.44 218.44) (xy 474.98 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea316797-468b-4796-a7bb-f31315745ca0")
 	)
 	(wire
 		(pts
@@ -4842,6 +5317,16 @@
 		)
 		(uuid "ff5e2474-4845-445d-bfb3-3fa7a84870e8")
 	)
+	(wire
+		(pts
+			(xy 472.44 227.33) (xy 474.98 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff71af43-1c62-4015-a9ac-63eba1e6a8d2")
+	)
 	(label "B2"
 		(at 426.72 45.72 0)
 		(effects
@@ -4911,6 +5396,16 @@
 			(justify left bottom)
 		)
 		(uuid "0bc3cbe8-190a-4889-9f40-307fd9a3bbac")
+	)
+	(label "Carry7"
+		(at 462.28 254 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0ec413e7-1cb8-452d-955a-b461510028c7")
 	)
 	(label "A4"
 		(at 22.86 246.38 180)
@@ -5082,6 +5577,16 @@
 		)
 		(uuid "4134bb3c-107d-4546-aea0-19aa23f37bfc")
 	)
+	(label "Carry6"
+		(at 462.28 245.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "44a62017-2f4f-4e53-815c-3f46a676a770")
+	)
 	(label "B3"
 		(at 22.86 180.34 180)
 		(effects
@@ -5101,6 +5606,16 @@
 			(justify left bottom)
 		)
 		(uuid "457b9ebc-4898-4ec8-accf-690d2af3de81")
+	)
+	(label "Carry4"
+		(at 462.28 227.33 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "464b8e5b-2f28-4d60-9baf-096a008b69c5")
 	)
 	(label "ManualInputGND"
 		(at 492.76 52.07 180)
@@ -5162,6 +5677,16 @@
 		)
 		(uuid "66d0f19f-00d2-458f-b762-5e020b00fff0")
 	)
+	(label "Carry2"
+		(at 462.28 209.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "68097ef0-72ae-43f9-88b4-902c59e28c48")
+	)
 	(label "Carry5"
 		(at 242.57 71.12 0)
 		(effects
@@ -5171,6 +5696,16 @@
 			(justify left bottom)
 		)
 		(uuid "68ab1495-cf95-4da6-a770-a78a957be085")
+	)
+	(label "Carry5"
+		(at 462.28 236.22 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "69df778a-8aa1-43c4-a274-0a99e1ee6e02")
 	)
 	(label "Carry3"
 		(at 123.19 213.36 0)
@@ -5191,6 +5726,16 @@
 			(justify left bottom)
 		)
 		(uuid "767d151d-1fca-48cd-972a-d0b385693b30")
+	)
+	(label "Carry3"
+		(at 462.28 218.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7eb9b473-7900-4e99-b47d-d773d3ae9b65")
 	)
 	(label "A8"
 		(at 505.46 121.92 0)
@@ -5472,6 +6017,16 @@
 		)
 		(uuid "c494c8eb-8067-4244-9af7-327b6e8308c1")
 	)
+	(label "Carry8"
+		(at 462.28 262.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ca6e5820-f340-4658-a79d-ca20c9594a28")
+	)
 	(label "A5"
 		(at 142.24 33.02 180)
 		(effects
@@ -5562,6 +6117,16 @@
 		)
 		(uuid "e0a6a5e6-f6a9-410d-840d-0829da0615d2")
 	)
+	(label "Carry1"
+		(at 462.28 200.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e6e6abad-9a2a-4abb-b92d-7d2548fe0184")
+	)
 	(label "OUT3"
 		(at 509.27 218.44 180)
 		(effects
@@ -5651,6 +6216,73 @@
 			(justify left bottom)
 		)
 		(uuid "ff97e6fe-9334-4e87-8836-a1197180f4f8")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 478.79 218.44 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "01e42b5c-6d74-4955-88cc-63e6fdf343c8")
+		(property "Reference" "R27"
+			(at 478.79 216.154 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 478.79 220.726 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 478.79 220.218 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 478.79 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 478.79 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "5f419717-be6c-4c90-8466-e8af9ae3ee1d")
+		)
+		(pin "1"
+			(uuid "7a0278e7-66a9-4039-9fba-85bdde0f8e55")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "R27")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "74xGxx:74LVC1G08")
@@ -5753,7 +6385,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 431.8 87.63 0)
 			(effects
 				(font
@@ -6143,6 +6775,214 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 478.79 227.33 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "076920e8-3070-40df-9b2a-96986ce653e8")
+		(property "Reference" "R28"
+			(at 478.79 225.044 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 478.79 229.616 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 478.79 229.108 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 478.79 227.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 478.79 227.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "efabdbf6-64e7-4e4a-91a1-9bd1fe443e63")
+		)
+		(pin "1"
+			(uuid "3870dc03-3d8f-4574-8587-274b03cf3744")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 468.63 262.89 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0ad26f7f-e12e-43fc-81d8-995175714fb6")
+		(property "Reference" "D32"
+			(at 468.63 260.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Amber"
+			(at 468.63 265.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 468.63 262.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 468.63 262.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 468.63 262.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 468.63 262.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "d172234e-fe63-4d21-b994-abc7f28ffea0")
+		)
+		(pin "1"
+			(uuid "db24e5cd-5cda-4a4e-9591-1c03c3e4f14c")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "D32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 483.87 255.27 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0c00671b-5a20-4b3f-90a6-7a59c8c4683a")
+		(property "Reference" "#PWR0128"
+			(at 483.87 261.62 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 486.156 255.524 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 483.87 255.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 483.87 255.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 483.87 255.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d7b3f565-8a7e-45c2-8e10-53c987ac276d")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "#PWR0128")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 515.62 245.11 180)
 		(unit 1)
@@ -6167,7 +7007,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 515.62 245.11 0)
 			(effects
 				(font
@@ -6243,7 +7083,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 520.7 64.008 90)
 			(effects
 				(font
@@ -6584,7 +7424,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "BYTECARD-FP:MSK12C02-SZ"
 			(at 499.11 36.83 0)
 			(effects
 				(font
@@ -6849,7 +7689,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 520.7 127.508 90)
 			(effects
 				(font
@@ -7047,7 +7887,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 525.78 211.328 90)
 			(effects
 				(font
@@ -7389,7 +8229,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "BYTECARD-FP:MSK12C02-SZ"
 			(at 420.37 100.33 0)
 			(effects
 				(font
@@ -7526,7 +8366,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "BYTECARD-FP:MSK12C02-SZ"
 			(at 499.11 62.23 0)
 			(effects
 				(font
@@ -7596,7 +8436,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 510.54 36.83 0)
 			(effects
 				(font
@@ -7672,7 +8512,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 515.62 227.33 0)
 			(effects
 				(font
@@ -7954,7 +8794,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 441.96 38.608 90)
 			(effects
 				(font
@@ -8021,7 +8861,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 510.54 113.03 0)
 			(effects
 				(font
@@ -8074,6 +8914,73 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 478.79 209.55 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "285b6b89-f4ac-4458-ad2e-bed453c5dfe4")
+		(property "Reference" "R26"
+			(at 478.79 207.264 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 478.79 211.836 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 478.79 211.328 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 478.79 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 478.79 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "6e4011cf-c1da-4a98-8790-492d130fe2db")
+		)
+		(pin "1"
+			(uuid "d573576b-4e3c-4da1-b510-5ee2bfb8af13")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "R26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 441.96 62.23 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8097,7 +9004,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 441.96 64.008 90)
 			(effects
 				(font
@@ -8199,6 +9106,72 @@
 			(project "BYTECARD"
 				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
 					(reference "#PWR097")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 510.54 167.64 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2beb66f6-fdbb-44df-991f-506a0903e38f")
+		(property "Reference" "#PWR0131"
+			(at 510.54 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VCC"
+			(at 510.54 164.084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 510.54 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 510.54 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 510.54 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ac8aed3e-0901-40d6-9486-f72b3f23c41e")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "#PWR0131")
 					(unit 1)
 				)
 			)
@@ -8402,6 +9375,153 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 468.63 245.11 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2dd9fb40-180e-4c33-a61e-d63f40728572")
+		(property "Reference" "D30"
+			(at 468.63 242.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Amber"
+			(at 468.63 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 468.63 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 468.63 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 468.63 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 468.63 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "b305ceba-499c-401b-9f77-74fd41f3be50")
+		)
+		(pin "1"
+			(uuid "41bb6f0a-96f8-4c21-a5fd-6e07a5ee3988")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "D30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Switch:SW_SPDT")
+		(at 518.16 167.64 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2fe3610b-851a-4d92-8ca6-445a9d7f3e11")
+		(property "Reference" "SW18"
+			(at 518.16 162.814 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SW_SPDT"
+			(at 518.16 161.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" "BYTECARD-FP:MSK12C02-SZ"
+			(at 518.16 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 518.16 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Switch, single pole double throw"
+			(at 518.16 167.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "eafa977a-cf2d-493c-a0f6-670bb5e42663")
+		)
+		(pin "1"
+			(uuid "0d591bcd-ffa1-4a6d-8238-cfeb522a90ea")
+		)
+		(pin "2"
+			(uuid "199ea9d5-844e-49da-b7a1-65617c126fb8")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "SW18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "74xGxx:74LVC1G08")
 		(at 78.74 128.27 0)
 		(unit 1)
@@ -8568,7 +9688,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "BYTECARD-FP:MSK12C02-SZ"
 			(at 518.16 149.86 0)
 			(effects
 				(font
@@ -8691,6 +9811,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 468.63 218.44 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "354b23a1-1c70-4abb-b096-1829ba56a6e4")
+		(property "Reference" "D27"
+			(at 468.63 215.9 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Amber"
+			(at 468.63 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 468.63 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 468.63 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 468.63 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 468.63 218.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "43d66b91-d5fa-4180-acc3-832ea9424aff")
+		)
+		(pin "1"
+			(uuid "9edc8542-097c-47ea-b5a5-54fff8ceaaab")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "D27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_SPDT")
 		(at 499.11 113.03 0)
 		(mirror y)
@@ -8717,7 +9913,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "BYTECARD-FP:MSK12C02-SZ"
 			(at 499.11 113.03 0)
 			(effects
 				(font
@@ -9126,7 +10322,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "BYTECARD-FP:MSK12C02-SZ"
 			(at 499.11 74.93 0)
 			(effects
 				(font
@@ -9231,6 +10427,147 @@
 			(project "BYTECARD"
 				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
 					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 483.87 201.93 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3923126e-a179-447d-b91a-bc43445b922f")
+		(property "Reference" "#PWR0122"
+			(at 483.87 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 486.156 202.184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 483.87 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 483.87 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 483.87 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7e091f99-4287-457b-860d-94a66804e5aa")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "#PWR0122")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 468.63 227.33 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "39d1762d-77d0-4294-ab72-f8ca057898ff")
+		(property "Reference" "D28"
+			(at 468.63 224.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Amber"
+			(at 468.63 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 468.63 227.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 468.63 227.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 468.63 227.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 468.63 227.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "873c4e1b-5795-4925-ac43-cd7bbe3ca593")
+		)
+		(pin "1"
+			(uuid "89c32dd1-a1ff-442d-b9c6-cbb3426761c3")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "D28")
 					(unit 1)
 				)
 			)
@@ -9685,7 +11022,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 510.54 49.53 0)
 			(effects
 				(font
@@ -10009,6 +11346,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 483.87 237.49 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "49da3876-6191-46b5-a9f4-42e5f7da16b3")
+		(property "Reference" "#PWR0126"
+			(at 483.87 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 486.156 237.744 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 483.87 237.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 483.87 237.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 483.87 237.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e90a8930-cb30-493f-8467-e4aabc439c02")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "#PWR0126")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 441.96 49.53 90)
 		(unit 1)
@@ -10033,7 +11435,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 441.96 51.308 90)
 			(effects
 				(font
@@ -10361,7 +11763,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 441.96 102.108 90)
 			(effects
 				(font
@@ -10601,6 +12003,82 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
+		(at 468.63 200.66 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "52fc5579-b52b-4eec-8fd2-0bff1c3194ab")
+		(property "Reference" "D25"
+			(at 468.63 198.12 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Amber"
+			(at 468.63 203.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 468.63 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 468.63 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 468.63 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 468.63 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "07ab5c32-e616-4364-8846-3afc901e2969")
+		)
+		(pin "1"
+			(uuid "a43c70cd-3f69-47f1-be9d-8c55304759e1")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "D25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
 		(at 431.8 113.03 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10624,7 +12102,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 431.8 113.03 0)
 			(effects
 				(font
@@ -11091,7 +12569,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 510.54 125.73 0)
 			(effects
 				(font
@@ -11169,7 +12647,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "BYTECARD-FP:MSK12C02-SZ"
 			(at 420.37 125.73 0)
 			(effects
 				(font
@@ -11239,7 +12717,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 515.62 209.55 0)
 			(effects
 				(font
@@ -11640,6 +13118,138 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 483.87 219.71 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "63618565-5578-478b-81f2-14c968b906d1")
+		(property "Reference" "#PWR0124"
+			(at 483.87 226.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 486.156 219.964 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 483.87 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 483.87 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 483.87 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3d9caff9-d75d-4cbc-8904-65206f6665f9")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "#PWR0124")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 478.79 245.11 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "63c94fdc-0a6f-4c50-9871-3cbbea955913")
+		(property "Reference" "R30"
+			(at 478.79 242.824 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 478.79 247.396 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 478.79 246.888 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 478.79 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 478.79 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7259ab6b-df8f-4950-9b41-3f1fb48893b9")
+		)
+		(pin "1"
+			(uuid "3dbffbcb-748e-47f0-b16a-dfbeaa2de7bd")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "R30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:VCC")
 		(at 50.8 205.74 0)
 		(unit 1)
@@ -11706,6 +13316,73 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 478.79 262.89 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "66df4216-ce75-4e59-baa9-1e58d94f0e4c")
+		(property "Reference" "R32"
+			(at 478.79 260.604 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 478.79 265.176 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 478.79 264.668 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 478.79 262.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 478.79 262.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "3b817d20-eed0-4f89-890b-87f222e49566")
+		)
+		(pin "1"
+			(uuid "29c6bf1e-0bf1-468f-bacf-23cca6d20b05")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 441.96 125.73 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -11729,7 +13406,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 441.96 127.508 90)
 			(effects
 				(font
@@ -11926,7 +13603,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 525.78 246.888 90)
 			(effects
 				(font
@@ -12058,7 +13735,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 525.78 202.438 90)
 			(effects
 				(font
@@ -12257,7 +13934,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "BYTECARD-FP:MSK12C02-SZ"
 			(at 420.37 49.53 0)
 			(effects
 				(font
@@ -12601,7 +14278,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "BYTECARD-FP:MSK12C02-SZ"
 			(at 420.37 36.83 0)
 			(effects
 				(font
@@ -12867,7 +14544,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 520.7 51.308 90)
 			(effects
 				(font
@@ -13011,7 +14688,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 520.7 89.408 90)
 			(effects
 				(font
@@ -13078,7 +14755,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 525.78 255.778 90)
 			(effects
 				(font
@@ -13147,7 +14824,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "BYTECARD-FP:MSK12C02-SZ"
 			(at 420.37 87.63 0)
 			(effects
 				(font
@@ -13655,7 +15332,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 510.54 62.23 0)
 			(effects
 				(font
@@ -14003,7 +15680,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 510.54 100.33 0)
 			(effects
 				(font
@@ -14276,7 +15953,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "BYTECARD-FP:MSK12C02-SZ"
 			(at 420.37 62.23 0)
 			(effects
 				(font
@@ -14316,6 +15993,71 @@
 			(project "BYTECARD"
 				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
 					(reference "SW12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 483.87 264.16 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "89c05b11-fea9-4a22-a1c5-2a4452943852")
+		(property "Reference" "#PWR0129"
+			(at 483.87 270.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 486.156 264.414 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 483.87 264.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 483.87 264.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 483.87 264.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ee8fced7-7c81-4dae-a2c4-d7f09b7ee0b6")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "#PWR0129")
 					(unit 1)
 				)
 			)
@@ -14423,7 +16165,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 515.62 262.89 0)
 			(effects
 				(font
@@ -14631,7 +16373,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "BYTECARD-FP:MSK12C02-SZ"
 			(at 499.11 49.53 0)
 			(effects
 				(font
@@ -15245,7 +16987,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 520.7 76.708 90)
 			(effects
 				(font
@@ -15378,7 +17120,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 431.8 49.53 0)
 			(effects
 				(font
@@ -15714,7 +17456,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 441.96 114.808 90)
 			(effects
 				(font
@@ -16326,7 +18068,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 520.7 114.808 90)
 			(effects
 				(font
@@ -16393,7 +18135,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 431.8 36.83 0)
 			(effects
 				(font
@@ -16471,7 +18213,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "BYTECARD-FP:MSK12C02-SZ"
 			(at 499.11 100.33 0)
 			(effects
 				(font
@@ -16576,6 +18318,71 @@
 			(project "BYTECARD"
 				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
 					(reference "#PWR0110")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 483.87 210.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b0486ff8-1229-48e4-b6f6-a8922878052a")
+		(property "Reference" "#PWR0123"
+			(at 483.87 217.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 486.156 211.074 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 483.87 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 483.87 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 483.87 210.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "256fd647-8fcd-4d2f-b70b-d4cbb81e3f0c")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "#PWR0123")
 					(unit 1)
 				)
 			)
@@ -16815,7 +18622,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "BYTECARD-FP:MSK12C02-SZ"
 			(at 420.37 74.93 0)
 			(effects
 				(font
@@ -16862,6 +18669,82 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
+		(at 468.63 236.22 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b8ae141a-cf20-4ee6-97ef-b0148b3bce69")
+		(property "Reference" "D29"
+			(at 468.63 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Amber"
+			(at 468.63 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 468.63 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 468.63 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 468.63 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 468.63 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "5380a850-76e0-4ff7-986a-0425bb9e4c2c")
+		)
+		(pin "1"
+			(uuid "69cd5c3c-1b4b-4f2c-bb18-bb045b1694fb")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "D29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
 		(at 515.62 218.44 180)
 		(unit 1)
 		(exclude_from_sim no)
@@ -16885,7 +18768,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 515.62 218.44 0)
 			(effects
 				(font
@@ -17091,7 +18974,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 510.54 87.63 0)
 			(effects
 				(font
@@ -17143,6 +19026,73 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 478.79 254 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bf243d9b-1814-4a30-a516-b9c69b9588e3")
+		(property "Reference" "R31"
+			(at 478.79 251.714 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 478.79 256.286 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 478.79 255.778 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 478.79 254 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 478.79 254 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "5f2335dd-7ec9-4767-99cb-eb78484a4c2c")
+		)
+		(pin "1"
+			(uuid "84760691-050e-458b-a0e4-a2a3c1cd613c")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_SPDT")
 		(at 499.11 125.73 0)
 		(mirror y)
@@ -17169,7 +19119,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "BYTECARD-FP:MSK12C02-SZ"
 			(at 499.11 125.73 0)
 			(effects
 				(font
@@ -17209,6 +19159,73 @@
 			(project "BYTECARD"
 				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
 					(reference "SW9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 478.79 200.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c0f48c98-3c84-4099-b10a-c68b08a5d4ca")
+		(property "Reference" "R25"
+			(at 478.79 198.374 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 478.79 202.946 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 478.79 202.438 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 478.79 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 478.79 200.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "0b3d9cad-c001-49fc-a2b6-b83a5738564d")
+		)
+		(pin "1"
+			(uuid "c268d045-bb8b-4c33-acbb-9fe4012e0a02")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -17381,7 +19398,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 520.7 38.608 90)
 			(effects
 				(font
@@ -17668,7 +19685,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 431.8 74.93 0)
 			(effects
 				(font
@@ -17820,7 +19837,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 431.8 125.73 0)
 			(effects
 				(font
@@ -17873,6 +19890,73 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 478.79 236.22 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cf2ab1c2-5c35-417e-a02c-8b1fb85093dd")
+		(property "Reference" "R29"
+			(at 478.79 233.934 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 478.79 238.506 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 478.79 237.998 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 478.79 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 478.79 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "6d0cea61-0311-4b8c-8688-9db6bd86a54c")
+		)
+		(pin "1"
+			(uuid "7b264a5d-2dbd-4d77-ac68-98f0142c946d")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 525.78 262.89 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -17896,7 +19980,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 525.78 264.668 90)
 			(effects
 				(font
@@ -17963,7 +20047,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 515.62 200.66 0)
 			(effects
 				(font
@@ -18104,7 +20188,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 520.7 102.108 90)
 			(effects
 				(font
@@ -18283,6 +20367,71 @@
 			(project "BYTECARD"
 				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
 					(reference "#PWR078")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VBUS")
+		(at 524.51 165.1 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d60d3c4e-46ca-4f18-ac48-1bbedde3b847")
+		(property "Reference" "#PWR0132"
+			(at 524.51 168.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "VBUS"
+			(at 524.51 161.544 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 524.51 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 524.51 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VBUS\""
+			(at 524.51 165.1 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c836e1d8-4a94-4e89-b7cb-d650a99ae122")
+		)
+		(instances
+			(project ""
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "#PWR0132")
 					(unit 1)
 				)
 			)
@@ -18728,7 +20877,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 525.78 220.218 90)
 			(effects
 				(font
@@ -18991,7 +21140,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 525.78 229.108 90)
 			(effects
 				(font
@@ -19200,7 +21349,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 510.54 74.93 0)
 			(effects
 				(font
@@ -19276,7 +21425,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 515.62 254 0)
 			(effects
 				(font
@@ -19535,6 +21684,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 483.87 246.38 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e5cb7cdf-a5b0-45c2-b2d7-dab475482ffb")
+		(property "Reference" "#PWR0127"
+			(at 483.87 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 486.156 246.634 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 483.87 246.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 483.87 246.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 483.87 246.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "48e49a3a-76cf-4932-8443-6aa7bf097abc")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "#PWR0127")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_SPDT")
 		(at 499.11 87.63 0)
 		(mirror y)
@@ -19561,7 +21775,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "BYTECARD-FP:MSK12C02-SZ"
 			(at 499.11 87.63 0)
 			(effects
 				(font
@@ -19601,6 +21815,71 @@
 			(project "BYTECARD"
 				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
 					(reference "SW6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 483.87 228.6 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e8967352-597a-4dbc-877c-883c3f03eb5b")
+		(property "Reference" "#PWR0125"
+			(at 483.87 234.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 486.156 228.854 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 483.87 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 483.87 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 483.87 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "68cc588e-2d12-41ef-baba-63a178f8058b")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "#PWR0125")
 					(unit 1)
 				)
 			)
@@ -19666,6 +21945,82 @@
 			(project "BYTECARD"
 				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
 					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 468.63 254 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e907500b-b7f5-4249-9765-0dcdc6bfb994")
+		(property "Reference" "D31"
+			(at 468.63 251.46 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Amber"
+			(at 468.63 256.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 468.63 254 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 468.63 254 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 468.63 254 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 468.63 254 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "111726e8-e30d-4cfe-91eb-0c5c7e8d510a")
+		)
+		(pin "1"
+			(uuid "6c9e81d5-59a1-4e48-ba8a-7d79d407a49c")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "D31")
 					(unit 1)
 				)
 			)
@@ -19904,7 +22259,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 525.78 237.998 90)
 			(effects
 				(font
@@ -20036,7 +22391,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 515.62 236.22 0)
 			(effects
 				(font
@@ -20112,7 +22467,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 441.96 89.408 90)
 			(effects
 				(font
@@ -20149,6 +22504,71 @@
 			(project "BYTECARD"
 				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
 					(reference "R5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 524.51 171.45 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f061c01a-d8c2-4c2c-b9d0-7744f054eb6a")
+		(property "Reference" "#PWR0130"
+			(at 524.51 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 526.796 171.704 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 524.51 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 524.51 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 524.51 171.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "06a8ce90-c583-4708-a713-60b0e3cb4336")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "#PWR0130")
 					(unit 1)
 				)
 			)
@@ -20362,6 +22782,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 468.63 209.55 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f51c5be5-67ec-422e-ac2d-903d1bb09f19")
+		(property "Reference" "D26"
+			(at 468.63 207.01 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Amber"
+			(at 468.63 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 468.63 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 468.63 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 468.63 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 468.63 209.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "37f41152-1222-4e61-940a-cf9b52876c8b")
+		)
+		(pin "1"
+			(uuid "0093226b-b89b-4a8c-8304-bd933bfa34ac")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "D26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "74xGxx:74LVC1G08")
 		(at 198.12 57.15 0)
 		(unit 1)
@@ -20464,7 +22960,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "BYTECARD-FP:MSK12C02-SZ"
 			(at 420.37 113.03 0)
 			(effects
 				(font
@@ -20534,7 +23030,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 431.8 62.23 0)
 			(effects
 				(font
@@ -21078,7 +23574,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 431.8 100.33 0)
 			(effects
 				(font
@@ -21154,7 +23650,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 441.96 76.708 90)
 			(effects
 				(font

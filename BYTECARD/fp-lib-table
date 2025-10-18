@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "BYTECARD-FP")(type "KiCad")(uri "/home/lemon/Projects/Crosstalk-Labs/BYTECARD/BYTECARD-FP.pretty")(options "")(descr ""))
+)
