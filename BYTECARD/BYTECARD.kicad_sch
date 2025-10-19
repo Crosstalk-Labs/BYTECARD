@@ -22425,8 +22425,8 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 106.68 60.96 0)
-		(mirror x)
+		(at 106.68 81.28 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -22434,7 +22434,7 @@
 		(dnp no)
 		(uuid "e9c16326-c3fb-4a09-8586-9d13b719dd94")
 		(property "Reference" "#PWR018"
-			(at 106.68 54.61 0)
+			(at 106.68 87.63 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22443,7 +22443,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 106.68 56.896 0)
+			(at 106.68 85.344 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22451,7 +22451,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 60.96 0)
+			(at 106.68 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22460,7 +22460,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 60.96 0)
+			(at 106.68 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -22469,7 +22469,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 106.68 60.96 0)
+			(at 106.68 81.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23752,8 +23752,8 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 106.68 81.28 0)
-		(mirror x)
+		(at 106.68 60.96 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -23761,7 +23761,7 @@
 		(dnp no)
 		(uuid "fc3dde98-3eff-4ddc-a0cd-978c49030739")
 		(property "Reference" "#PWR017"
-			(at 106.68 77.47 0)
+			(at 106.68 64.77 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23770,7 +23770,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 106.68 85.344 0)
+			(at 106.68 56.896 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23778,7 +23778,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 106.68 81.28 0)
+			(at 106.68 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23787,7 +23787,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 106.68 81.28 0)
+			(at 106.68 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -23796,7 +23796,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 106.68 81.28 0)
+			(at 106.68 60.96 0)
 			(effects
 				(font
 					(size 1.27 1.27)
