@@ -58,7 +58,7 @@
 	(attr smd)
 	(fp_line
 		(start -14.5 -4)
-		(end -14.5 -9)
+		(end -14.5 -8.25)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -67,7 +67,7 @@
 		(uuid "0176167f-0885-426e-aeb1-8b056ea437c4")
 	)
 	(fp_line
-		(start -14.5 8.5)
+		(start -14.5 7.75)
 		(end -14.5 3.5)
 		(stroke
 			(width 0.05)
@@ -78,7 +78,7 @@
 	)
 	(fp_line
 		(start -13 2)
-		(end 4.5 2)
+		(end 3.75 2)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -87,8 +87,8 @@
 		(uuid "19fecd1d-f8b7-43bf-9377-f5a7b092d94e")
 	)
 	(fp_line
-		(start -12 -11.5)
-		(end 13 -11.5)
+		(start -12 -10.75)
+		(end 13.25 -10.75)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -97,8 +97,8 @@
 		(uuid "d4aa38c3-b1ff-4cbb-82da-412500e43ac8")
 	)
 	(fp_line
-		(start -5 -9)
-		(end -5 -5)
+		(start -5 -8.25)
+		(end -5 -5.75)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -107,7 +107,17 @@
 		(uuid "6980666c-c0ec-41bb-98df-589aa90a0192")
 	)
 	(fp_line
-		(start -5 -5)
+		(start -5 5.25)
+		(end -5 7.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "5d7ee4a7-968d-4b5b-9637-983369dcf27e")
+	)
+	(fp_line
+		(start -4.25 -5)
 		(end 12.5 -5)
 		(stroke
 			(width 0.05)
@@ -117,18 +127,8 @@
 		(uuid "69496164-0858-456a-aaf7-322374dc26bf")
 	)
 	(fp_line
-		(start -5 4.5)
-		(end -5 8.5)
-		(stroke
-			(width 0.05)
-			(type default)
-		)
-		(layer "Edge.Cuts")
-		(uuid "5d7ee4a7-968d-4b5b-9637-983369dcf27e")
-	)
-	(fp_line
-		(start -5 8.5)
-		(end 13 8.5)
+		(start -4.25 8.5)
+		(end 13.25 8.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -137,7 +137,7 @@
 		(uuid "775a6d06-5556-4ae2-acef-da199753dcc2")
 	)
 	(fp_line
-		(start 4.5 -2.5)
+		(start 3.75 -2.5)
 		(end -13 -2.5)
 		(stroke
 			(width 0.05)
@@ -147,8 +147,8 @@
 		(uuid "98569879-b3c4-475f-8f54-4033e0454142")
 	)
 	(fp_line
-		(start 4.5 2)
-		(end 4.5 -2.5)
+		(start 4.5 1.25)
+		(end 4.5 -1.75)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -158,7 +158,7 @@
 	)
 	(fp_line
 		(start 12.5 4.5)
-		(end -5 4.5)
+		(end -4.25 4.5)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -167,8 +167,8 @@
 		(uuid "c26fe433-e593-455f-bd63-ecd993504cfc")
 	)
 	(fp_line
-		(start 13 -9)
-		(end -5 -9)
+		(start 13.25 -9)
+		(end -4.25 -9)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -177,8 +177,8 @@
 		(uuid "14ee3253-773e-4d89-a9e6-da2a368d073c")
 	)
 	(fp_line
-		(start 13 11)
-		(end -12 11)
+		(start 13.25 10.25)
+		(end -12 10.25)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -187,14 +187,14 @@
 		(uuid "314664c5-897c-4b07-8b05-758026a35650")
 	)
 	(fp_line
-		(start 14 -10.5)
-		(end 14 -10)
+		(start 14 -10)
+		(end 14 -9.75)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "3fd4ef6f-e370-4fcb-a654-e6eb73212b00")
+		(uuid "7c0a0bc4-81e6-4762-b48e-2f2979083fe8")
 	)
 	(fp_line
 		(start 14 -3.5)
@@ -208,18 +208,18 @@
 	)
 	(fp_line
 		(start 14 9.5)
-		(end 14 10)
+		(end 14 9.25)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "428e91e5-ba93-4a8f-af3c-6f1e6fa8e1d7")
+		(uuid "84ec045a-f0d5-45f3-a19f-ef9481c5d28d")
 	)
 	(fp_arc
-		(start -14.5 -9)
-		(mid -13.767767 -10.767767)
-		(end -12 -11.5)
+		(start -14.5 -8.25)
+		(mid -13.767767 -10.017767)
+		(end -12 -10.75)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -250,15 +250,81 @@
 		(uuid "f059eddb-385c-4d69-9f64-d5412f845bb3")
 	)
 	(fp_arc
-		(start -12 11)
-		(mid -13.767767 10.267767)
-		(end -14.5 8.5)
+		(start -12 10.25)
+		(mid -13.767767 9.517767)
+		(end -14.5 7.75)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
 		(uuid "3d8f724a-9cd7-41a9-8a73-70af00d668e2")
+	)
+	(fp_arc
+		(start -5 -8.25)
+		(mid -4.78033 -8.78033)
+		(end -4.25 -9)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "d5868699-a03f-4edb-a9eb-4723740fde2c")
+	)
+	(fp_arc
+		(start -5 5.25)
+		(mid -4.78033 4.71967)
+		(end -4.25 4.5)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "845ce4d2-c47b-4831-acb9-80e958c7125a")
+	)
+	(fp_arc
+		(start -4.25 -5)
+		(mid -4.78033 -5.21967)
+		(end -5 -5.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "7f4782cf-c803-4abf-b210-139c040f9ffb")
+	)
+	(fp_arc
+		(start -4.25 8.5)
+		(mid -4.78033 8.28033)
+		(end -5 7.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "d47740e6-d6cc-4c1b-b7a5-2058041dd611")
+	)
+	(fp_arc
+		(start 3.75 -2.5)
+		(mid 4.28033 -2.28033)
+		(end 4.5 -1.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "c1556e8d-ac42-471f-b97c-c92075b229f1")
+	)
+	(fp_arc
+		(start 4.5 1.25)
+		(mid 4.28033 1.78033)
+		(end 3.75 2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "07f91206-52b4-4ba0-a181-2006be542387")
 	)
 	(fp_arc
 		(start 12.5 -5)
@@ -272,37 +338,37 @@
 		(uuid "7ae9852d-05bc-425b-a8e4-840cb0083c1d")
 	)
 	(fp_arc
-		(start 13 -11.5)
-		(mid 13.707107 -11.207107)
-		(end 14 -10.5)
+		(start 13.25 -10.75)
+		(mid 13.78033 -10.53033)
+		(end 14 -10)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "92a90663-b18c-4f7f-bd13-eca5245cb2cf")
+		(uuid "533c71ae-3ab2-4c26-ad43-eba182ace054")
 	)
 	(fp_arc
-		(start 13 8.5)
-		(mid 13.707107 8.792893)
-		(end 14 9.5)
+		(start 13.25 8.5)
+		(mid 13.78033 8.71967)
+		(end 14 9.25)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "a8eda65b-d928-45b2-9b0f-7c98b1b6c986")
+		(uuid "12d35944-a7c2-492d-9a73-4504d3738c61")
 	)
 	(fp_arc
-		(start 14 -10)
-		(mid 13.707107 -9.292893)
-		(end 13 -9)
+		(start 14 -9.75)
+		(mid 13.78033 -9.21967)
+		(end 13.25 -9)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "53b4252f-3740-4f72-8818-a32a0e65507a")
+		(uuid "87575e54-bd37-4100-b0c7-e3b95d30c74a")
 	)
 	(fp_arc
 		(start 14 3)
@@ -316,15 +382,15 @@
 		(uuid "a25f9626-a4f5-40b9-b55c-be2aeec94a18")
 	)
 	(fp_arc
-		(start 14 10)
-		(mid 13.707107 10.707107)
-		(end 13 11)
+		(start 14 9.5)
+		(mid 13.78033 10.03033)
+		(end 13.25 10.25)
 		(stroke
 			(width 0.05)
 			(type default)
 		)
 		(layer "Edge.Cuts")
-		(uuid "637b1cf1-037f-45a0-887f-0891d1655d6a")
+		(uuid "6f625a44-623b-4261-b16e-b76113c6a5d8")
 	)
 	(fp_text user "-"
 		(at 0.5 0.25 0)
