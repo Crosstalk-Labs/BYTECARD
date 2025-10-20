@@ -1,0 +1,115 @@
+(footprint "CT-6EP"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 5.08 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "dceb191d-8895-401e-9401-f658eb71c7f2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "CT-6EP"
+		(at 0 6.58 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1523b551-957f-48d8-b4e1-f0254f61a759")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d9be7c6a-24a1-4415-b4d6-ae685bd59ed9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "db88f040-bf28-4328-a1cf-44e0b67a8da1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3.5 -2.75)
+		(end 3.5 4.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e509b334-61ee-4f31-a3da-89034fec9a86")
+	)
+	(fp_line
+		(start 3.5 -2.75)
+		(end -3.5 4.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "00cf7b22-521f-4849-af87-699c66375c8a")
+	)
+	(fp_rect
+		(start -3.5 -2.75)
+		(end 3.5 4.25)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "5ca7a05c-d1a5-4b68-8d58-ab72272a8c24")
+	)
+	(pad "1" thru_hole circle
+		(at -2.5 2)
+		(size 0.75 0.75)
+		(drill 0.45)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "63711ed7-dad4-4994-8093-0e42addfb3f1")
+	)
+	(pad "2" thru_hole circle
+		(at 0 -0.5)
+		(size 0.75 0.75)
+		(drill 0.45)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "33e62947-9440-4235-b3fa-5033b563f7ec")
+	)
+	(pad "3" thru_hole circle
+		(at 2.5 2)
+		(size 0.75 0.75)
+		(drill 0.45)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "650b4634-cf6c-461d-aa85-48569c7e7740")
+	)
+	(embedded_fonts no)
+)
