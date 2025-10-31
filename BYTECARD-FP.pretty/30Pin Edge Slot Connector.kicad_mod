@@ -56,8 +56,8 @@
 	)
 	(attr smd)
 	(fp_line
-		(start -24 0)
-		(end -24 -5.08)
+		(start -20.3 0)
+		(end -20.3 -5.08)
 		(stroke
 			(width 0.1)
 			(type solid)
@@ -66,8 +66,8 @@
 		(uuid "37a16530-15f5-4d15-914c-0587daefc416")
 	)
 	(fp_line
-		(start 24 0)
-		(end 24 -5.08)
+		(start 20.3 0)
+		(end 20.3 -5.08)
 		(stroke
 			(width 0.1)
 			(type solid)

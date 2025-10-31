@@ -7745,7 +7745,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 478.79 220.726 90)
 			(effects
 				(font
@@ -8302,7 +8302,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 478.79 229.616 90)
 			(effects
 				(font
@@ -8369,7 +8369,7 @@
 				)
 			)
 		)
-		(property "Value" "Amber"
+		(property "Value" "Red"
 			(at 468.63 265.43 0)
 			(effects
 				(font
@@ -8510,7 +8510,7 @@
 				)
 			)
 		)
-		(property "Value" "Orange"
+		(property "Value" "Green"
 			(at 515.62 247.65 0)
 			(effects
 				(font
@@ -8586,7 +8586,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 520.7 64.516 90)
 			(effects
 				(font
@@ -9257,7 +9257,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 520.7 128.016 90)
 			(effects
 				(font
@@ -9455,7 +9455,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "5Ω"
 			(at 525.78 211.836 90)
 			(effects
 				(font
@@ -10080,7 +10080,7 @@
 				)
 			)
 		)
-		(property "Value" "Orange"
+		(property "Value" "Green"
 			(at 515.62 229.87 0)
 			(effects
 				(font
@@ -10427,7 +10427,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 441.96 39.116 90)
 			(effects
 				(font
@@ -10570,7 +10570,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 478.79 211.836 90)
 			(effects
 				(font
@@ -10637,7 +10637,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 441.96 64.516 90)
 			(effects
 				(font
@@ -11032,7 +11032,7 @@
 				)
 			)
 		)
-		(property "Value" "Amber"
+		(property "Value" "Yellow"
 			(at 468.63 247.65 0)
 			(effects
 				(font
@@ -11468,7 +11468,7 @@
 				)
 			)
 		)
-		(property "Value" "Amber"
+		(property "Value" "Yellow"
 			(at 468.63 220.98 0)
 			(effects
 				(font
@@ -12155,7 +12155,7 @@
 				)
 			)
 		)
-		(property "Value" "Amber"
+		(property "Value" "Yellow"
 			(at 468.63 229.87 0)
 			(effects
 				(font
@@ -13220,7 +13220,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 441.96 51.816 90)
 			(effects
 				(font
@@ -13613,7 +13613,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 441.96 102.616 90)
 			(effects
 				(font
@@ -13876,7 +13876,7 @@
 				)
 			)
 		)
-		(property "Value" "Amber"
+		(property "Value" "Yellow"
 			(at 468.63 203.2 0)
 			(effects
 				(font
@@ -14697,7 +14697,7 @@
 				)
 			)
 		)
-		(property "Value" "Orange"
+		(property "Value" "Green"
 			(at 515.62 212.09 0)
 			(effects
 				(font
@@ -15187,7 +15187,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 478.79 247.396 90)
 			(effects
 				(font
@@ -15319,7 +15319,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "55Ω"
 			(at 478.79 265.176 90)
 			(effects
 				(font
@@ -15386,7 +15386,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 441.96 128.016 90)
 			(effects
 				(font
@@ -15583,7 +15583,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "5Ω"
 			(at 525.78 247.396 90)
 			(effects
 				(font
@@ -15715,7 +15715,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "5Ω"
 			(at 525.78 202.946 90)
 			(effects
 				(font
@@ -16524,7 +16524,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 520.7 51.816 90)
 			(effects
 				(font
@@ -16668,7 +16668,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 520.7 89.916 90)
 			(effects
 				(font
@@ -16735,7 +16735,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "5Ω"
 			(at 525.78 256.286 90)
 			(effects
 				(font
@@ -18145,7 +18145,7 @@
 				)
 			)
 		)
-		(property "Value" "Orange"
+		(property "Value" "Green"
 			(at 515.62 265.43 0)
 			(effects
 				(font
@@ -19032,7 +19032,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 520.7 77.216 90)
 			(effects
 				(font
@@ -19501,7 +19501,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 441.96 115.316 90)
 			(effects
 				(font
@@ -20113,7 +20113,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 520.7 115.316 90)
 			(effects
 				(font
@@ -20867,7 +20867,7 @@
 				)
 			)
 		)
-		(property "Value" "Amber"
+		(property "Value" "Yellow"
 			(at 468.63 238.76 0)
 			(effects
 				(font
@@ -20943,7 +20943,7 @@
 				)
 			)
 		)
-		(property "Value" "Orange"
+		(property "Value" "Green"
 			(at 515.62 220.98 0)
 			(effects
 				(font
@@ -21225,7 +21225,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 478.79 256.286 90)
 			(effects
 				(font
@@ -21364,7 +21364,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 478.79 202.946 90)
 			(effects
 				(font
@@ -21573,7 +21573,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 520.7 39.116 90)
 			(effects
 				(font
@@ -22088,7 +22088,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 478.79 238.506 90)
 			(effects
 				(font
@@ -22155,7 +22155,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "5Ω"
 			(at 525.78 265.176 90)
 			(effects
 				(font
@@ -22222,7 +22222,7 @@
 				)
 			)
 		)
-		(property "Value" "Orange"
+		(property "Value" "Green"
 			(at 515.62 203.2 0)
 			(effects
 				(font
@@ -22363,7 +22363,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 520.7 102.616 90)
 			(effects
 				(font
@@ -23122,7 +23122,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "5Ω"
 			(at 525.78 220.726 90)
 			(effects
 				(font
@@ -23385,7 +23385,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "5Ω"
 			(at 525.78 229.616 90)
 			(effects
 				(font
@@ -23670,7 +23670,7 @@
 				)
 			)
 		)
-		(property "Value" "Orange"
+		(property "Value" "Green"
 			(at 515.62 256.54 0)
 			(effects
 				(font
@@ -24220,7 +24220,7 @@
 				)
 			)
 		)
-		(property "Value" "Amber"
+		(property "Value" "Yellow"
 			(at 468.63 256.54 0)
 			(effects
 				(font
@@ -24504,7 +24504,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "5Ω"
 			(at 525.78 238.506 90)
 			(effects
 				(font
@@ -24636,7 +24636,7 @@
 				)
 			)
 		)
-		(property "Value" "Orange"
+		(property "Value" "Green"
 			(at 515.62 238.76 0)
 			(effects
 				(font
@@ -24712,7 +24712,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 441.96 89.916 90)
 			(effects
 				(font
@@ -25051,7 +25051,7 @@
 				)
 			)
 		)
-		(property "Value" "Amber"
+		(property "Value" "Yellow"
 			(at 468.63 212.09 0)
 			(effects
 				(font
@@ -25895,7 +25895,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "50Ω"
 			(at 441.96 77.216 90)
 			(effects
 				(font

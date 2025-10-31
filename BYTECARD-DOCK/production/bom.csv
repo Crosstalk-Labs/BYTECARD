@@ -1,0 +1,7 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+A1,RaspberryPi_Pico_Common_Unspecified,1,RaspberryPi_Pico,
+J1,Edge Slot Connector Base,1,Conn_02x15_Odd_Even,
+R1,0805,1,50,
+R2,CT-6EP,1,2-2k,
+TP1,TestPoint_Plated_Hole_D2.0mm,1,VCC Voltage,
+TP2,TestPoint_Plated_Hole_D2.0mm,1,GND,
