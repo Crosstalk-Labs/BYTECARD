@@ -1889,6 +1889,161 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:LED"
 			(pin_numbers
 				(hide yes)
@@ -2847,6 +3002,18 @@
 		(uuid "05776f66-3d02-4cc5-96d0-0e51282f987a")
 	)
 	(junction
+		(at 337.82 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06a8276d-d800-47eb-9bf7-30e29d5790cb")
+	)
+	(junction
+		(at 355.6 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "087981a1-6d85-4316-b59b-4373143b84a6")
+	)
+	(junction
 		(at 147.32 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2863,6 +3030,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "10d2d1b5-4b41-4ec5-b6be-ff50aef64450")
+	)
+	(junction
+		(at 302.26 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "11c7d008-4918-49f8-9937-9220ba81dfaf")
 	)
 	(junction
 		(at 505.46 36.83)
@@ -2889,6 +3062,12 @@
 		(uuid "1b95e8fd-c3b3-4f45-906d-4895216aafc0")
 	)
 	(junction
+		(at 328.93 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2ea17d1b-8767-4399-87a1-2b0bf8364899")
+	)
+	(junction
 		(at 63.5 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2899,6 +3078,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "30dbfaf1-45ef-4129-8dce-73b508d621fe")
+	)
+	(junction
+		(at 355.6 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "33989121-2411-42f4-9da5-008a76ef133f")
 	)
 	(junction
 		(at 63.5 177.8)
@@ -2931,10 +3116,28 @@
 		(uuid "484be582-79bd-406f-9b82-1da2a7ea8db1")
 	)
 	(junction
+		(at 328.93 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "50409f41-c9a6-41fe-b300-6ab66a727709")
+	)
+	(junction
+		(at 302.26 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "53dd3f95-877b-4c22-8239-6bc73e0e0c5c")
+	)
+	(junction
 		(at 194.31 254)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "570e04a9-57a8-4628-9892-76761afb23c7")
+	)
+	(junction
+		(at 346.71 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5ef8918e-ecca-4062-a19c-fe9a8a217b59")
 	)
 	(junction
 		(at 426.72 74.93)
@@ -2965,6 +3168,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6eab2835-1a53-43ed-961e-9f5c5297b79c")
+	)
+	(junction
+		(at 320.04 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "70d1c18f-ed8e-4e28-80b7-6949509da3bd")
 	)
 	(junction
 		(at 426.72 87.63)
@@ -3033,6 +3242,12 @@
 		(uuid "cc033fae-d974-45be-9d8f-7cf95a2d505f")
 	)
 	(junction
+		(at 311.15 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ce21a510-7467-47d3-a30e-fd702b538c49")
+	)
+	(junction
 		(at 182.88 106.68)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3057,6 +3272,12 @@
 		(uuid "d57ca9e5-cde3-4635-9975-286a6100c1df")
 	)
 	(junction
+		(at 311.15 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d7d777df-50ad-4386-b290-bada616266ea")
+	)
+	(junction
 		(at 182.88 35.56)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3069,6 +3290,18 @@
 		(uuid "dd17a363-a740-42e6-a064-9fa4e707778a")
 	)
 	(junction
+		(at 337.82 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dd46f4f2-fad9-42b6-bce6-d9c21703b940")
+	)
+	(junction
+		(at 320.04 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "df2f9872-8939-422b-ae1a-9df8e3fff472")
+	)
+	(junction
 		(at 59.69 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3079,6 +3312,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e29d5cff-68f1-4c98-a119-24781b3b20a7")
+	)
+	(junction
+		(at 346.71 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e5ac6312-067c-451d-bd6d-87ea3bfcaab7")
 	)
 	(junction
 		(at 33.02 33.02)
@@ -3185,6 +3424,16 @@
 			(type default)
 		)
 		(uuid "04b05d1f-db3f-423d-a9c7-c58b4dc64ebd")
+	)
+	(wire
+		(pts
+			(xy 328.93 152.4) (xy 355.6 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "052d82b9-438e-4f5c-a7c6-2afc9445b326")
 	)
 	(wire
 		(pts
@@ -3508,6 +3757,16 @@
 	)
 	(wire
 		(pts
+			(xy 320.04 160.02) (xy 328.93 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a2e93fe-b002-495a-a520-9fd2f09124b6")
+	)
+	(wire
+		(pts
 			(xy 435.61 100.33) (xy 438.15 100.33)
 		)
 		(stroke
@@ -3715,6 +3974,16 @@
 			(type default)
 		)
 		(uuid "2f86ca43-0a90-4c3b-889a-23f0cfe859f0")
+	)
+	(wire
+		(pts
+			(xy 355.6 160.02) (xy 355.6 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fcf5252-3219-4a5f-b72f-cfa854898af6")
 	)
 	(wire
 		(pts
@@ -4358,6 +4627,16 @@
 	)
 	(wire
 		(pts
+			(xy 302.26 152.4) (xy 311.15 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59952ec4-9b9e-441a-b681-3e58271bcb41")
+	)
+	(wire
+		(pts
 			(xy 182.88 201.93) (xy 179.07 201.93)
 		)
 		(stroke
@@ -4378,6 +4657,16 @@
 	)
 	(wire
 		(pts
+			(xy 311.15 152.4) (xy 320.04 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d7b99fe-aedc-4d5d-9035-2a34a9d2cd5c")
+	)
+	(wire
+		(pts
 			(xy 447.04 87.63) (xy 445.77 87.63)
 		)
 		(stroke
@@ -4395,6 +4684,16 @@
 			(type default)
 		)
 		(uuid "5e0f5a1b-749d-4aa2-b923-1140e23b65f3")
+	)
+	(wire
+		(pts
+			(xy 328.93 160.02) (xy 355.6 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f16a61a-86b2-4a08-9aa9-7f356fdc1553")
 	)
 	(wire
 		(pts
@@ -5148,6 +5447,16 @@
 	)
 	(wire
 		(pts
+			(xy 311.15 160.02) (xy 320.04 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99c04cd8-66b8-483c-9498-86e41fb730c7")
+	)
+	(wire
+		(pts
 			(xy 238.76 213.36) (xy 242.57 213.36)
 		)
 		(stroke
@@ -5555,6 +5864,16 @@
 			(type default)
 		)
 		(uuid "b7c5746d-a393-45f9-8173-03ce2005c5e2")
+	)
+	(wire
+		(pts
+			(xy 320.04 152.4) (xy 328.93 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7ef8aa9-64b7-4b5f-9842-3ba1636a7cdc")
 	)
 	(wire
 		(pts
@@ -5985,6 +6304,16 @@
 			(type default)
 		)
 		(uuid "d230358c-5b5b-4208-9cd8-8ee2b8a3d72b")
+	)
+	(wire
+		(pts
+			(xy 293.37 152.4) (xy 302.26 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2811ac2-59bf-4703-9fc7-4ab4244cad11")
 	)
 	(wire
 		(pts
@@ -6458,6 +6787,16 @@
 	)
 	(wire
 		(pts
+			(xy 355.6 151.13) (xy 355.6 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed7e08e3-d3aa-4c0a-a21c-4e42ed8d4fe0")
+	)
+	(wire
+		(pts
 			(xy 35.56 142.24) (xy 33.02 142.24)
 		)
 		(stroke
@@ -6555,6 +6894,16 @@
 			(type default)
 		)
 		(uuid "f293453e-875c-41a9-b264-d0d73d49e6e2")
+	)
+	(wire
+		(pts
+			(xy 293.37 160.02) (xy 302.26 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f34bf7ae-0541-4ea9-b5aa-a7ea639fc4fa")
 	)
 	(wire
 		(pts
@@ -6755,6 +7104,16 @@
 			(type default)
 		)
 		(uuid "fe1a8487-898d-4592-9533-f6085314b4c7")
+	)
+	(wire
+		(pts
+			(xy 302.26 160.02) (xy 311.15 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe646cd2-e1e7-4530-a052-d1b39a959f20")
 	)
 	(wire
 		(pts
@@ -7927,7 +8286,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 478.79 220.726 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8582,7 +8941,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 478.79 229.616 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8918,7 +9277,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 520.7 64.516 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9709,7 +10068,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 520.7 128.016 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9943,7 +10302,7 @@
 				)
 			)
 		)
-		(property "Value" "5Ω"
+		(property "Value" "1.2kΩ"
 			(at 525.78 211.836 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11087,7 +11446,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 441.96 39.116 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11256,7 +11615,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 478.79 211.836 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11335,7 +11694,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 441.96 64.516 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14358,7 +14717,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 441.96 51.816 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14823,7 +15182,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 441.96 102.616 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16001,6 +16360,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 355.6 161.29 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "59c32fa5-46fd-4228-a986-5fc445d5bfb6")
+		(property "Reference" "#PWR0142"
+			(at 355.6 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 355.6 165.354 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 355.6 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 355.6 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 355.6 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "be4cabca-ac72-42bb-9eab-78ce06ff5026")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "#PWR0142")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Switch:SW_SPDT")
 		(at 420.37 125.73 0)
 		(mirror y)
@@ -16681,7 +17117,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 478.79 247.396 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16837,7 +17273,7 @@
 				)
 			)
 		)
-		(property "Value" "55Ω"
+		(property "Value" "1.2kΩ"
 			(at 478.79 265.176 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16916,7 +17352,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 441.96 128.016 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17149,7 +17585,7 @@
 				)
 			)
 		)
-		(property "Value" "5Ω"
+		(property "Value" "1.2kΩ"
 			(at 525.78 247.396 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17305,7 +17741,7 @@
 				)
 			)
 		)
-		(property "Value" "5Ω"
+		(property "Value" "1.2kΩ"
 			(at 525.78 202.946 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18258,7 +18694,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 520.7 51.816 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18426,7 +18862,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 520.7 89.916 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18485,6 +18921,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 355.6 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "767f8365-e058-4f7e-a9f0-dd928035d852")
+		(property "Reference" "C4"
+			(at 355.6 154.178 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 355.854 158.242 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 356.5652 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 355.6 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 355.6 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "320509d9-fda7-4a09-8070-a3d72c25d2fd")
+		)
+		(pin "1"
+			(uuid "591470ab-da73-46ea-a078-cfc2207c09e8")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 525.78 254 90)
 		(unit 1)
@@ -18505,7 +19022,7 @@
 				)
 			)
 		)
-		(property "Value" "5Ω"
+		(property "Value" "1.2kΩ"
 			(at 525.78 256.286 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18891,6 +19408,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 337.82 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7c3d310e-4733-4427-b4bb-c223e197c8e0")
+		(property "Reference" "C2"
+			(at 337.82 154.178 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 338.074 158.242 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 338.7852 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 337.82 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 337.82 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b0aaec45-7da4-4a4b-a735-c3acb4852411")
+		)
+		(pin "1"
+			(uuid "a6a07b48-5a77-4d21-ac3c-bef87b5e15d5")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "74xGxx:74AHC1G32")
 		(at 226.06 71.12 0)
 		(unit 1)
@@ -18974,6 +19572,87 @@
 			(project "BYTECARD"
 				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
 					(reference "U25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 302.26 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7ca14c8a-5c2c-4639-9669-b27e2b2e240b")
+		(property "Reference" "C7"
+			(at 302.26 154.178 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 302.514 158.242 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 303.2252 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 302.26 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 302.26 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "7eeb0744-8bfb-4ffb-b3bb-a132ddb53813")
+		)
+		(pin "1"
+			(uuid "0057df4d-cdeb-43f6-b074-dc2dc15ad087")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -19325,6 +20004,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 346.71 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7fbfc357-8c1d-4a01-af48-94a2ba61a68a")
+		(property "Reference" "C3"
+			(at 346.71 154.178 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 346.964 158.242 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 347.6752 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 346.71 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 346.71 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "550138da-2be7-4c4f-9937-717f81b1e5a3")
+		)
+		(pin "1"
+			(uuid "e5ccb309-9625-4cbb-be94-67a36f7ee53a")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 447.04 50.8 0)
 		(unit 1)
@@ -19473,6 +20233,83 @@
 			(project "BYTECARD"
 				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
 					(reference "#PWR084")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 355.6 151.13 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "81f6476e-62aa-4405-8c62-b3fb2ae5332e")
+		(property "Reference" "#PWR0141"
+			(at 355.6 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VCC"
+			(at 355.6 147.066 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 355.6 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 355.6 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
+			(at 355.6 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "03b9b130-9e74-4941-975f-e49cf3780104")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "#PWR0141")
 					(unit 1)
 				)
 			)
@@ -20300,6 +21137,87 @@
 			(project "BYTECARD"
 				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
 					(reference "#PWR052")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 328.93 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8c0c317f-e0d3-45a4-8835-fcaf3db57f77")
+		(property "Reference" "C1"
+			(at 328.93 154.178 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 329.184 158.242 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 329.8952 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 328.93 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 328.93 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b2fdbb17-b507-499b-b7ac-0158b69b0c70")
+		)
+		(pin "1"
+			(uuid "5944d590-e095-46a6-a1d2-6ba767771362")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "C1")
 					(unit 1)
 				)
 			)
@@ -21204,7 +22122,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 520.7 77.216 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21739,6 +22657,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 311.15 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9b15d99c-a055-43b8-b48d-75e83a1d7682")
+		(property "Reference" "C6"
+			(at 311.15 154.178 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 311.404 158.242 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 312.1152 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 311.15 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 311.15 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "19eead26-2878-41a7-afa8-030c1fd820ef")
+		)
+		(pin "1"
+			(uuid "09708a09-a94a-457c-9191-6dc1300285e7")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 441.96 113.03 90)
 		(unit 1)
@@ -21759,7 +22758,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 441.96 115.316 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22479,7 +23478,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 520.7 115.316 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23791,7 +24790,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 478.79 256.286 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23954,7 +24953,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 478.79 202.946 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24199,7 +25198,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 520.7 39.116 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24782,6 +25781,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 293.37 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cefa6c38-9250-4740-b76b-950fa53e59e3")
+		(property "Reference" "C8"
+			(at 293.37 154.178 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 293.624 158.242 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 294.3352 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 293.37 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 293.37 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b932e2d0-ec59-4173-88ba-29c7738bb310")
+		)
+		(pin "1"
+			(uuid "8fbbca90-3ff1-4ee7-b389-74c7a5b0fd5f")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 478.79 236.22 90)
 		(unit 1)
@@ -24802,7 +25882,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 478.79 238.506 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24881,7 +25961,7 @@
 				)
 			)
 		)
-		(property "Value" "5Ω"
+		(property "Value" "1.2kΩ"
 			(at 525.78 265.176 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25127,7 +26207,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 520.7 102.616 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26018,7 +27098,7 @@
 				)
 			)
 		)
-		(property "Value" "5Ω"
+		(property "Value" "1.2kΩ"
 			(at 525.78 220.726 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26329,7 +27409,7 @@
 				)
 			)
 		)
-		(property "Value" "5Ω"
+		(property "Value" "1.2kΩ"
 			(at 525.78 229.616 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27646,7 +28726,7 @@
 				)
 			)
 		)
-		(property "Value" "5Ω"
+		(property "Value" "1.2kΩ"
 			(at 525.78 238.506 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27892,7 +28972,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 441.96 89.916 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28854,6 +29934,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 320.04 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fab1cc6b-03ee-40c4-a4a9-3f143409a6ba")
+		(property "Reference" "C5"
+			(at 320.04 154.178 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 320.294 158.242 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 321.0052 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 320.04 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 320.04 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "49352ed6-dd90-403e-8c11-08674b64168e")
+		)
+		(pin "1"
+			(uuid "312ac56f-43ed-4704-98c0-482cb30ab576")
+		)
+		(instances
+			(project "BYTECARD"
+				(path "/822732c5-e2b5-4435-b1f6-d236224567f4"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "74xGxx:74AHC1G32")
 		(at 226.06 284.48 0)
 		(unit 1)
@@ -29285,7 +30446,7 @@
 				)
 			)
 		)
-		(property "Value" "50Ω"
+		(property "Value" "1.2kΩ"
 			(at 441.96 77.216 90)
 			(show_name no)
 			(do_not_autoplace no)
